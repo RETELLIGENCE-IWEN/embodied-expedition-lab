@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+*.pyc
+results/
+elab_worlds/
+Builds/
